@@ -1,0 +1,20 @@
+{
+  "name": "javas",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build:a": "esbuild TestA.ts --bundle --outfile=bundleA.js --platform=browser --format=iife",
+    "build:b": "esbuild TestB.ts --bundle --outfile=bundleB.js --platform=browser --format=iife",
+    "start": "npx http-server"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "esbuild": "^0.25.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.0"
+  }
+}
